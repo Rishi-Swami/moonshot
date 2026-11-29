@@ -9,10 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-11-20T19:52:14.690319",
-      "message": "Jupiter quote failed for SBF"
-    },
-    {
       "time": "2026-11-21T18:58:01.874941",
       "message": "Jupiter quote failed for AVGOx"
     },
@@ -87,7 +83,11 @@
     {
       "time": "2026-11-29T00:52:19.300470",
       "message": "Jupiter quote failed for Fortnite2"
+    },
+    {
+      "time": "2026-11-29T20:15:38.017883",
+      "message": "Jupiter quote failed for Cloudlk"
     }
   ],
-  "saved_at": "2026-11-29T00:52:21.800232"
+  "saved_at": "2026-11-29T20:15:52.508482"
 }
