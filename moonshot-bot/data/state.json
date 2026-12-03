@@ -9,14 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-11-26T03:44:08.843975",
-      "message": "Jupiter quote failed for TSLAx"
-    },
-    {
-      "time": "2026-11-26T21:16:27.384104",
-      "message": "Jupiter quote failed for Gforce"
-    },
-    {
       "time": "2026-11-26T21:16:27.605554",
       "message": "Jupiter quote failed for hSOL"
     },
@@ -87,7 +79,15 @@
     {
       "time": "2026-12-01T01:37:26.125393",
       "message": "Jupiter quote failed for LMSM"
+    },
+    {
+      "time": "2026-12-03T14:51:46.469188",
+      "message": "Jupiter quote failed for QI"
+    },
+    {
+      "time": "2026-12-03T14:51:49.136098",
+      "message": "Jupiter quote failed for Wccrown"
     }
   ],
-  "saved_at": "2026-12-02T10:33:15.870227"
+  "saved_at": "2026-12-03T14:51:54.169768"
 }
