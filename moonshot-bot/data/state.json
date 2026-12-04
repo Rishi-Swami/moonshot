@@ -9,10 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-11-26T21:16:27.605554",
-      "message": "Jupiter quote failed for hSOL"
-    },
-    {
       "time": "2026-11-27T03:40:34.360479",
       "message": "Jupiter quote failed for SPCX"
     },
@@ -87,7 +83,11 @@
     {
       "time": "2026-12-03T14:51:49.136098",
       "message": "Jupiter quote failed for Wccrown"
+    },
+    {
+      "time": "2026-12-04T08:42:25.431747",
+      "message": "Jupiter quote failed for hSOL"
     }
   ],
-  "saved_at": "2026-12-03T14:51:54.169768"
+  "saved_at": "2026-12-04T08:42:28.142193"
 }
