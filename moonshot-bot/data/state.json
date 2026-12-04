@@ -9,18 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-11-27T03:40:34.360479",
-      "message": "Jupiter quote failed for SPCX"
-    },
-    {
-      "time": "2026-11-27T03:40:34.400130",
-      "message": "Jupiter quote failed for WETH"
-    },
-    {
-      "time": "2026-11-27T03:40:34.447771",
-      "message": "Jupiter quote failed for SPCX"
-    },
-    {
       "time": "2026-11-27T20:57:54.876359",
       "message": "Jupiter quote failed for ORBSRV"
     },
@@ -87,7 +75,19 @@
     {
       "time": "2026-12-04T08:42:25.431747",
       "message": "Jupiter quote failed for hSOL"
+    },
+    {
+      "time": "2026-12-04T20:35:50.764764",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-04T20:35:50.784952",
+      "message": "Jupiter quote failed for ZEC"
+    },
+    {
+      "time": "2026-12-04T20:35:50.797809",
+      "message": "Jupiter quote failed for ZEC"
     }
   ],
-  "saved_at": "2026-12-04T08:42:28.142193"
+  "saved_at": "2026-12-04T20:35:53.174668"
 }
