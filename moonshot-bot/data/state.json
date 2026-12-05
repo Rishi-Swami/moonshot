@@ -9,10 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-11-28T03:12:49.989669",
-      "message": "Jupiter quote failed for SOMHAWK"
-    },
-    {
       "time": "2026-11-28T19:48:40.281882",
       "message": "Jupiter quote failed for Hugtro"
     },
@@ -87,7 +83,11 @@
     {
       "time": "2026-12-05T02:39:52.447636",
       "message": "Jupiter quote failed for WBTC"
+    },
+    {
+      "time": "2026-12-05T20:12:30.764727",
+      "message": "Jupiter quote failed for wXMR"
     }
   ],
-  "saved_at": "2026-12-05T02:39:55.357042"
+  "saved_at": "2026-12-05T20:12:33.524199"
 }
