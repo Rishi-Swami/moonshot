@@ -9,14 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-11-27T20:57:54.876359",
-      "message": "Jupiter quote failed for ORBSRV"
-    },
-    {
-      "time": "2026-11-27T20:57:54.892475",
-      "message": "Jupiter quote failed for ORBSRV"
-    },
-    {
       "time": "2026-11-28T03:12:49.989669",
       "message": "Jupiter quote failed for SOMHAWK"
     },
@@ -87,7 +79,15 @@
     {
       "time": "2026-12-04T20:35:50.797809",
       "message": "Jupiter quote failed for ZEC"
+    },
+    {
+      "time": "2026-12-05T02:39:52.426171",
+      "message": "Jupiter quote failed for GALLWAL"
+    },
+    {
+      "time": "2026-12-05T02:39:52.447636",
+      "message": "Jupiter quote failed for WBTC"
     }
   ],
-  "saved_at": "2026-12-04T20:35:53.174668"
+  "saved_at": "2026-12-05T02:39:55.357042"
 }
