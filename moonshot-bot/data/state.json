@@ -9,26 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-11-28T19:48:40.281882",
-      "message": "Jupiter quote failed for Hugtro"
-    },
-    {
-      "time": "2026-11-28T19:48:40.387002",
-      "message": "Jupiter quote failed for SPCX"
-    },
-    {
-      "time": "2026-11-28T19:48:40.424463",
-      "message": "Jupiter quote failed for COINx"
-    },
-    {
-      "time": "2026-11-29T00:52:19.300470",
-      "message": "Jupiter quote failed for Fortnite2"
-    },
-    {
-      "time": "2026-11-29T20:15:38.017883",
-      "message": "Jupiter quote failed for Cloudlk"
-    },
-    {
       "time": "2026-11-30T02:01:37.490197",
       "message": "Jupiter quote failed for PIURA"
     },
@@ -87,7 +67,27 @@
     {
       "time": "2026-12-05T20:12:30.764727",
       "message": "Jupiter quote failed for wXMR"
+    },
+    {
+      "time": "2026-12-06T01:45:13.439785",
+      "message": "Jupiter quote failed for STRK"
+    },
+    {
+      "time": "2026-12-06T01:45:13.465884",
+      "message": "Jupiter quote failed for STRK"
+    },
+    {
+      "time": "2026-12-06T01:45:13.492109",
+      "message": "Jupiter quote failed for STRK"
+    },
+    {
+      "time": "2026-12-06T01:45:14.451387",
+      "message": "Jupiter quote failed for STRK"
+    },
+    {
+      "time": "2026-12-06T01:45:14.477235",
+      "message": "Jupiter quote failed for STRK"
     }
   ],
-  "saved_at": "2026-12-05T20:12:33.524199"
+  "saved_at": "2026-12-06T01:45:17.312319"
 }
