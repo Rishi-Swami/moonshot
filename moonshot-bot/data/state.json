@@ -9,22 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-11-30T02:01:37.490197",
-      "message": "Jupiter quote failed for PIURA"
-    },
-    {
-      "time": "2026-12-01T01:37:25.099500",
-      "message": "Jupiter quote failed for LMSM"
-    },
-    {
-      "time": "2026-12-01T01:37:25.112388",
-      "message": "Jupiter quote failed for LMSM"
-    },
-    {
-      "time": "2026-12-01T01:37:25.127363",
-      "message": "Jupiter quote failed for LMSM"
-    },
-    {
       "time": "2026-12-01T01:37:26.111320",
       "message": "Jupiter quote failed for LMSM"
     },
@@ -87,7 +71,23 @@
     {
       "time": "2026-12-06T01:45:14.477235",
       "message": "Jupiter quote failed for STRK"
+    },
+    {
+      "time": "2026-12-07T01:55:33.510762",
+      "message": "Jupiter quote failed for WBTC"
+    },
+    {
+      "time": "2026-12-07T01:55:33.536502",
+      "message": "Jupiter quote failed for WBTC"
+    },
+    {
+      "time": "2026-12-07T01:55:33.563658",
+      "message": "Jupiter quote failed for WBTC"
+    },
+    {
+      "time": "2026-12-07T01:55:34.521555",
+      "message": "Jupiter quote failed for WBTC"
     }
   ],
-  "saved_at": "2026-12-06T20:13:09.824967"
+  "saved_at": "2026-12-07T01:55:37.319218"
 }
