@@ -9,10 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-01T01:37:26.111320",
-      "message": "Jupiter quote failed for LMSM"
-    },
-    {
       "time": "2026-12-01T01:37:26.125393",
       "message": "Jupiter quote failed for LMSM"
     },
@@ -87,7 +83,11 @@
     {
       "time": "2026-12-07T01:55:34.521555",
       "message": "Jupiter quote failed for WBTC"
+    },
+    {
+      "time": "2026-12-08T23:24:08.009741",
+      "message": "Jupiter quote failed for SPCX"
     }
   ],
-  "saved_at": "2026-12-08T01:42:54.169521"
+  "saved_at": "2026-12-08T23:24:10.506507"
 }
