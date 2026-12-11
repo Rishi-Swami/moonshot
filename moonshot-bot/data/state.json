@@ -9,26 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-01T01:37:26.125393",
-      "message": "Jupiter quote failed for LMSM"
-    },
-    {
-      "time": "2026-12-03T14:51:46.469188",
-      "message": "Jupiter quote failed for QI"
-    },
-    {
-      "time": "2026-12-03T14:51:49.136098",
-      "message": "Jupiter quote failed for Wccrown"
-    },
-    {
-      "time": "2026-12-04T08:42:25.431747",
-      "message": "Jupiter quote failed for hSOL"
-    },
-    {
-      "time": "2026-12-04T20:35:50.764764",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
       "time": "2026-12-04T20:35:50.784952",
       "message": "Jupiter quote failed for ZEC"
     },
@@ -87,7 +67,27 @@
     {
       "time": "2026-12-08T23:24:08.009741",
       "message": "Jupiter quote failed for SPCX"
+    },
+    {
+      "time": "2026-12-11T05:38:59.973238",
+      "message": "Jupiter quote failed for ANT"
+    },
+    {
+      "time": "2026-12-11T05:39:00.008997",
+      "message": "Jupiter quote failed for ANTHROPIC"
+    },
+    {
+      "time": "2026-12-11T05:39:00.019875",
+      "message": "Jupiter quote failed for ANTHROPIC"
+    },
+    {
+      "time": "2026-12-11T05:39:00.986041",
+      "message": "Jupiter quote failed for ANTHROPIC"
+    },
+    {
+      "time": "2026-12-11T05:39:01.019363",
+      "message": "Jupiter quote failed for ANTHROPIC"
     }
   ],
-  "saved_at": "2026-12-10T02:44:32.887050"
+  "saved_at": "2026-12-11T05:39:03.384952"
 }
