@@ -9,18 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-04T20:35:50.784952",
-      "message": "Jupiter quote failed for ZEC"
-    },
-    {
-      "time": "2026-12-04T20:35:50.797809",
-      "message": "Jupiter quote failed for ZEC"
-    },
-    {
-      "time": "2026-12-05T02:39:52.426171",
-      "message": "Jupiter quote failed for GALLWAL"
-    },
-    {
       "time": "2026-12-05T02:39:52.447636",
       "message": "Jupiter quote failed for WBTC"
     },
@@ -87,7 +75,19 @@
     {
       "time": "2026-12-11T05:39:01.019363",
       "message": "Jupiter quote failed for ANTHROPIC"
+    },
+    {
+      "time": "2026-12-12T05:37:52.155629",
+      "message": "Jupiter quote failed for BEAT"
+    },
+    {
+      "time": "2026-12-12T05:37:52.176890",
+      "message": "Jupiter quote failed for OPENAI"
+    },
+    {
+      "time": "2026-12-12T05:37:52.186638",
+      "message": "Jupiter quote failed for OPENAI"
     }
   ],
-  "saved_at": "2026-12-11T05:39:03.384952"
+  "saved_at": "2026-12-12T05:37:54.634781"
 }
