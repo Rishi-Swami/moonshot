@@ -9,14 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-05T20:12:30.764727",
-      "message": "Jupiter quote failed for wXMR"
-    },
-    {
-      "time": "2026-12-06T01:45:13.439785",
-      "message": "Jupiter quote failed for STRK"
-    },
-    {
       "time": "2026-12-06T01:45:13.465884",
       "message": "Jupiter quote failed for STRK"
     },
@@ -87,7 +79,15 @@
     {
       "time": "2026-12-13T04:10:40.834478",
       "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-14T03:35:43.898116",
+      "message": "Jupiter quote failed for Vicet"
+    },
+    {
+      "time": "2026-12-14T03:35:43.953713",
+      "message": "Jupiter quote failed for WEIGHTS"
     }
   ],
-  "saved_at": "2026-12-13T04:10:43.275056"
+  "saved_at": "2026-12-14T03:35:46.923782"
 }
