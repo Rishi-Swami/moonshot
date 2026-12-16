@@ -9,30 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-06T01:45:13.492109",
-      "message": "Jupiter quote failed for STRK"
-    },
-    {
-      "time": "2026-12-06T01:45:14.451387",
-      "message": "Jupiter quote failed for STRK"
-    },
-    {
-      "time": "2026-12-06T01:45:14.477235",
-      "message": "Jupiter quote failed for STRK"
-    },
-    {
-      "time": "2026-12-07T01:55:33.510762",
-      "message": "Jupiter quote failed for WBTC"
-    },
-    {
-      "time": "2026-12-07T01:55:33.536502",
-      "message": "Jupiter quote failed for WBTC"
-    },
-    {
-      "time": "2026-12-07T01:55:33.563658",
-      "message": "Jupiter quote failed for WBTC"
-    },
-    {
       "time": "2026-12-07T01:55:34.521555",
       "message": "Jupiter quote failed for WBTC"
     },
@@ -87,7 +63,31 @@
     {
       "time": "2026-12-16T05:47:44.862249",
       "message": "Jupiter quote failed for XIDINE"
+    },
+    {
+      "time": "2026-12-16T20:56:03.519744",
+      "message": "Jupiter quote failed for ORXML"
+    },
+    {
+      "time": "2026-12-16T20:56:03.539642",
+      "message": "Jupiter quote failed for ORXML"
+    },
+    {
+      "time": "2026-12-16T20:56:05.931439",
+      "message": "Jupiter quote failed for STONK"
+    },
+    {
+      "time": "2026-12-16T20:56:05.952733",
+      "message": "Jupiter quote failed for STONK"
+    },
+    {
+      "time": "2026-12-16T20:56:05.968146",
+      "message": "Jupiter quote failed for STONK"
+    },
+    {
+      "time": "2026-12-16T20:56:06.944627",
+      "message": "Jupiter quote failed for STONK"
     }
   ],
-  "saved_at": "2026-12-16T05:47:47.673410"
+  "saved_at": "2026-12-16T20:56:09.404350"
 }
