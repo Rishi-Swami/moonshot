@@ -9,10 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-06T01:45:13.465884",
-      "message": "Jupiter quote failed for STRK"
-    },
-    {
       "time": "2026-12-06T01:45:13.492109",
       "message": "Jupiter quote failed for STRK"
     },
@@ -87,7 +83,11 @@
     {
       "time": "2026-12-14T03:35:43.953713",
       "message": "Jupiter quote failed for WEIGHTS"
+    },
+    {
+      "time": "2026-12-16T05:47:44.862249",
+      "message": "Jupiter quote failed for XIDINE"
     }
   ],
-  "saved_at": "2026-12-15T09:54:25.683348"
+  "saved_at": "2026-12-16T05:47:47.673410"
 }
