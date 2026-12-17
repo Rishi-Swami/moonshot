@@ -9,18 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-07T01:55:34.521555",
-      "message": "Jupiter quote failed for WBTC"
-    },
-    {
-      "time": "2026-12-08T23:24:08.009741",
-      "message": "Jupiter quote failed for SPCX"
-    },
-    {
-      "time": "2026-12-11T05:38:59.973238",
-      "message": "Jupiter quote failed for ANT"
-    },
-    {
       "time": "2026-12-11T05:39:00.008997",
       "message": "Jupiter quote failed for ANTHROPIC"
     },
@@ -87,7 +75,19 @@
     {
       "time": "2026-12-16T20:56:06.944627",
       "message": "Jupiter quote failed for STONK"
+    },
+    {
+      "time": "2026-12-17T17:50:07.873803",
+      "message": "Jupiter quote failed for hSOL"
+    },
+    {
+      "time": "2026-12-17T17:50:07.897463",
+      "message": "Jupiter quote failed for hSOL"
+    },
+    {
+      "time": "2026-12-17T17:50:07.922480",
+      "message": "Jupiter quote failed for hSOL"
     }
   ],
-  "saved_at": "2026-12-17T01:44:43.120719"
+  "saved_at": "2026-12-17T17:50:10.487306"
 }
