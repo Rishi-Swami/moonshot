@@ -9,18 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-11T05:39:00.008997",
-      "message": "Jupiter quote failed for ANTHROPIC"
-    },
-    {
-      "time": "2026-12-11T05:39:00.019875",
-      "message": "Jupiter quote failed for ANTHROPIC"
-    },
-    {
-      "time": "2026-12-11T05:39:00.986041",
-      "message": "Jupiter quote failed for ANTHROPIC"
-    },
-    {
       "time": "2026-12-11T05:39:01.019363",
       "message": "Jupiter quote failed for ANTHROPIC"
     },
@@ -87,7 +75,19 @@
     {
       "time": "2026-12-17T17:50:07.922480",
       "message": "Jupiter quote failed for hSOL"
+    },
+    {
+      "time": "2026-12-17T21:38:33.039928",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-17T21:38:33.066164",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-17T21:38:35.404231",
+      "message": "Jupiter quote failed for ANT"
     }
   ],
-  "saved_at": "2026-12-17T17:50:10.487306"
+  "saved_at": "2026-12-17T21:38:38.108094"
 }
