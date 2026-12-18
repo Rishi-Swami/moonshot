@@ -9,14 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-11T05:39:01.019363",
-      "message": "Jupiter quote failed for ANTHROPIC"
-    },
-    {
-      "time": "2026-12-12T05:37:52.155629",
-      "message": "Jupiter quote failed for BEAT"
-    },
-    {
       "time": "2026-12-12T05:37:52.176890",
       "message": "Jupiter quote failed for OPENAI"
     },
@@ -87,7 +79,15 @@
     {
       "time": "2026-12-17T21:38:35.404231",
       "message": "Jupiter quote failed for ANT"
+    },
+    {
+      "time": "2026-12-18T17:35:35.410075",
+      "message": "Jupiter quote failed for CATCHAIR"
+    },
+    {
+      "time": "2026-12-18T17:35:35.586001",
+      "message": "Jupiter quote failed for GMEx"
     }
   ],
-  "saved_at": "2026-12-18T01:00:10.953982"
+  "saved_at": "2026-12-18T17:35:38.289123"
 }
