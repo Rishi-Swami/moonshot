@@ -9,34 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-16T20:56:05.952733",
-      "message": "Jupiter quote failed for STONK"
-    },
-    {
-      "time": "2026-12-16T20:56:05.968146",
-      "message": "Jupiter quote failed for STONK"
-    },
-    {
-      "time": "2026-12-16T20:56:06.944627",
-      "message": "Jupiter quote failed for STONK"
-    },
-    {
-      "time": "2026-12-17T17:50:07.873803",
-      "message": "Jupiter quote failed for hSOL"
-    },
-    {
-      "time": "2026-12-17T17:50:07.897463",
-      "message": "Jupiter quote failed for hSOL"
-    },
-    {
-      "time": "2026-12-17T17:50:07.922480",
-      "message": "Jupiter quote failed for hSOL"
-    },
-    {
-      "time": "2026-12-17T21:38:33.039928",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
       "time": "2026-12-17T21:38:33.066164",
       "message": "Jupiter quote failed for FRONTIER"
     },
@@ -87,7 +59,35 @@
     {
       "time": "2026-12-19T19:59:51.634613",
       "message": "Jupiter quote failed for INSTAR"
+    },
+    {
+      "time": "2026-12-19T22:56:44.025935",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-19T22:56:44.039232",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-19T22:56:44.050999",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-19T22:56:45.037288",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-19T22:56:45.050791",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-19T22:56:49.232508",
+      "message": "Jupiter quote failed for OSTR"
+    },
+    {
+      "time": "2026-12-19T22:56:49.248462",
+      "message": "Jupiter quote failed for LEEDCAN"
     }
   ],
-  "saved_at": "2026-12-19T19:59:54.048245"
+  "saved_at": "2026-12-19T22:56:51.681350"
 }
