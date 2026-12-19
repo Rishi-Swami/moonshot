@@ -9,10 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-12T05:37:52.176890",
-      "message": "Jupiter quote failed for OPENAI"
-    },
-    {
       "time": "2026-12-12T05:37:52.186638",
       "message": "Jupiter quote failed for OPENAI"
     },
@@ -87,7 +83,11 @@
     {
       "time": "2026-12-18T17:35:35.586001",
       "message": "Jupiter quote failed for GMEx"
+    },
+    {
+      "time": "2026-12-19T00:43:57.555623",
+      "message": "Jupiter quote failed for DAKCL"
     }
   ],
-  "saved_at": "2026-12-18T21:18:09.902546"
+  "saved_at": "2026-12-19T00:44:03.581315"
 }
