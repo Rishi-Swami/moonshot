@@ -9,26 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-14T03:35:43.953713",
-      "message": "Jupiter quote failed for WEIGHTS"
-    },
-    {
-      "time": "2026-12-16T05:47:44.862249",
-      "message": "Jupiter quote failed for XIDINE"
-    },
-    {
-      "time": "2026-12-16T20:56:03.519744",
-      "message": "Jupiter quote failed for ORXML"
-    },
-    {
-      "time": "2026-12-16T20:56:03.539642",
-      "message": "Jupiter quote failed for ORXML"
-    },
-    {
-      "time": "2026-12-16T20:56:05.931439",
-      "message": "Jupiter quote failed for STONK"
-    },
-    {
       "time": "2026-12-16T20:56:05.952733",
       "message": "Jupiter quote failed for STONK"
     },
@@ -87,7 +67,27 @@
     {
       "time": "2026-12-19T16:50:09.888936",
       "message": "Jupiter quote failed for cbLTC"
+    },
+    {
+      "time": "2026-12-19T19:59:50.607972",
+      "message": "Jupiter quote failed for INSTAR"
+    },
+    {
+      "time": "2026-12-19T19:59:50.621205",
+      "message": "Jupiter quote failed for INSTAR"
+    },
+    {
+      "time": "2026-12-19T19:59:50.633375",
+      "message": "Jupiter quote failed for INSTAR"
+    },
+    {
+      "time": "2026-12-19T19:59:51.619551",
+      "message": "Jupiter quote failed for INSTAR"
+    },
+    {
+      "time": "2026-12-19T19:59:51.634613",
+      "message": "Jupiter quote failed for INSTAR"
     }
   ],
-  "saved_at": "2026-12-19T16:50:12.324999"
+  "saved_at": "2026-12-19T19:59:54.048245"
 }
