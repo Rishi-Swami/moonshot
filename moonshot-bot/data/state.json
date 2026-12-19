@@ -9,18 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-12T05:37:52.186638",
-      "message": "Jupiter quote failed for OPENAI"
-    },
-    {
-      "time": "2026-12-13T04:10:40.834478",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-14T03:35:43.898116",
-      "message": "Jupiter quote failed for Vicet"
-    },
-    {
       "time": "2026-12-14T03:35:43.953713",
       "message": "Jupiter quote failed for WEIGHTS"
     },
@@ -87,7 +75,19 @@
     {
       "time": "2026-12-19T00:43:57.555623",
       "message": "Jupiter quote failed for DAKCL"
+    },
+    {
+      "time": "2026-12-19T16:50:09.840619",
+      "message": "Jupiter quote failed for cbLTC"
+    },
+    {
+      "time": "2026-12-19T16:50:09.867369",
+      "message": "Jupiter quote failed for cbLTC"
+    },
+    {
+      "time": "2026-12-19T16:50:09.888936",
+      "message": "Jupiter quote failed for cbLTC"
     }
   ],
-  "saved_at": "2026-12-19T00:44:03.581315"
+  "saved_at": "2026-12-19T16:50:12.324999"
 }
