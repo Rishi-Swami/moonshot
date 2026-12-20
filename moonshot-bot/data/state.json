@@ -9,38 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-19T16:50:09.867369",
-      "message": "Jupiter quote failed for cbLTC"
-    },
-    {
-      "time": "2026-12-19T16:50:09.888936",
-      "message": "Jupiter quote failed for cbLTC"
-    },
-    {
-      "time": "2026-12-19T19:59:50.607972",
-      "message": "Jupiter quote failed for INSTAR"
-    },
-    {
-      "time": "2026-12-19T19:59:50.621205",
-      "message": "Jupiter quote failed for INSTAR"
-    },
-    {
-      "time": "2026-12-19T19:59:50.633375",
-      "message": "Jupiter quote failed for INSTAR"
-    },
-    {
-      "time": "2026-12-19T19:59:51.619551",
-      "message": "Jupiter quote failed for INSTAR"
-    },
-    {
-      "time": "2026-12-19T19:59:51.634613",
-      "message": "Jupiter quote failed for INSTAR"
-    },
-    {
-      "time": "2026-12-19T22:56:44.025935",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
       "time": "2026-12-19T22:56:44.039232",
       "message": "Jupiter quote failed for FRONTIER"
     },
@@ -87,7 +55,39 @@
     {
       "time": "2026-12-20T01:47:11.301598",
       "message": "Jupiter quote failed for OPENAI"
+    },
+    {
+      "time": "2026-12-20T20:33:57.134889",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T20:33:57.157195",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T20:33:57.175999",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T20:33:58.147716",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T20:33:58.170657",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T20:34:01.723384",
+      "message": "Jupiter quote failed for FROGBOY"
+    },
+    {
+      "time": "2026-12-20T20:34:01.742097",
+      "message": "Jupiter quote failed for FROGBOY"
+    },
+    {
+      "time": "2026-12-20T20:34:01.763915",
+      "message": "Jupiter quote failed for FROGBOY"
     }
   ],
-  "saved_at": "2026-12-20T17:05:24.255974"
+  "saved_at": "2026-12-20T20:34:04.515019"
 }
