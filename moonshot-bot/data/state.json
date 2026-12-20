@@ -9,30 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-17T21:38:33.066164",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-17T21:38:35.404231",
-      "message": "Jupiter quote failed for ANT"
-    },
-    {
-      "time": "2026-12-18T17:35:35.410075",
-      "message": "Jupiter quote failed for CATCHAIR"
-    },
-    {
-      "time": "2026-12-18T17:35:35.586001",
-      "message": "Jupiter quote failed for GMEx"
-    },
-    {
-      "time": "2026-12-19T00:43:57.555623",
-      "message": "Jupiter quote failed for DAKCL"
-    },
-    {
-      "time": "2026-12-19T16:50:09.840619",
-      "message": "Jupiter quote failed for cbLTC"
-    },
-    {
       "time": "2026-12-19T16:50:09.867369",
       "message": "Jupiter quote failed for cbLTC"
     },
@@ -87,7 +63,31 @@
     {
       "time": "2026-12-19T22:56:49.248462",
       "message": "Jupiter quote failed for LEEDCAN"
+    },
+    {
+      "time": "2026-12-20T01:47:04.246985",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T01:47:04.260268",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T01:47:04.273903",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T01:47:05.258906",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T01:47:05.275338",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-20T01:47:11.301598",
+      "message": "Jupiter quote failed for OPENAI"
     }
   ],
-  "saved_at": "2026-12-19T22:56:51.681350"
+  "saved_at": "2026-12-20T01:47:14.004783"
 }
