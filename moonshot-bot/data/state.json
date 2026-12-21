@@ -9,42 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-19T22:56:49.248462",
-      "message": "Jupiter quote failed for LEEDCAN"
-    },
-    {
-      "time": "2026-12-20T01:47:04.246985",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-20T01:47:04.260268",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-20T01:47:04.273903",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-20T01:47:05.258906",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-20T01:47:05.275338",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-20T01:47:11.301598",
-      "message": "Jupiter quote failed for OPENAI"
-    },
-    {
-      "time": "2026-12-20T20:33:57.134889",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-20T20:33:57.157195",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
       "time": "2026-12-20T20:33:57.175999",
       "message": "Jupiter quote failed for FRONTIER"
     },
@@ -87,7 +51,43 @@
     {
       "time": "2026-12-20T23:49:45.240845",
       "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-21T03:11:40.494502",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-21T03:11:40.514179",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-21T03:11:40.530245",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-21T03:11:41.507348",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-21T03:11:41.526401",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-21T03:11:42.942490",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-21T03:11:42.961766",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-21T03:11:42.985476",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-21T03:11:43.953821",
+      "message": "Jupiter quote failed for FRONTIER"
     }
   ],
-  "saved_at": "2026-12-20T23:49:51.408745"
+  "saved_at": "2026-12-21T03:11:46.425027"
 }
