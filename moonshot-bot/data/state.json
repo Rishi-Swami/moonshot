@@ -9,14 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-22T02:37:40.290205",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-22T02:37:40.306030",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
       "time": "2026-12-22T02:37:41.289160",
       "message": "Jupiter quote failed for FRONTIER"
     },
@@ -87,7 +79,15 @@
     {
       "time": "2026-12-23T03:41:40.702175",
       "message": "Jupiter quote failed for SYRUP"
+    },
+    {
+      "time": "2026-12-23T18:52:41.787038",
+      "message": "Jupiter quote failed for GPRO"
+    },
+    {
+      "time": "2026-12-23T18:52:51.608453",
+      "message": "Jupiter quote failed for GPRO"
     }
   ],
-  "saved_at": "2026-12-23T03:41:43.150011"
+  "saved_at": "2026-12-23T18:52:53.953154"
 }
