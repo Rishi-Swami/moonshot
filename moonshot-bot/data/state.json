@@ -9,26 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-22T19:00:33.485957",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-22T19:00:34.436631",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-22T19:00:34.459091",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
-      "time": "2026-12-22T23:47:11.029468",
-      "message": "Jupiter quote failed for WBTC"
-    },
-    {
-      "time": "2026-12-22T23:47:11.123632",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
       "time": "2026-12-23T03:41:39.084085",
       "message": "Jupiter quote failed for WBTC"
     },
@@ -87,7 +67,27 @@
     {
       "time": "2026-12-27T17:55:54.382774",
       "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-27T22:02:35.488555",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-27T22:02:35.506831",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-27T22:02:35.520621",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-27T22:02:36.500695",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2026-12-27T22:02:36.514277",
+      "message": "Jupiter quote failed for FRONTIER"
     }
   ],
-  "saved_at": "2026-12-27T17:56:08.098541"
+  "saved_at": "2026-12-27T22:02:50.064374"
 }
