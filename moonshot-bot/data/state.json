@@ -9,10 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-23T03:41:39.237213",
-      "message": "Jupiter quote failed for FRONTIER"
-    },
-    {
       "time": "2026-12-23T03:41:40.685382",
       "message": "Jupiter quote failed for SYRUP"
     },
@@ -87,7 +83,11 @@
     {
       "time": "2026-12-28T22:13:53.698459",
       "message": "Jupiter quote failed for GEMLOCK"
+    },
+    {
+      "time": "2026-12-29T19:48:11.097122",
+      "message": "Jupiter quote failed for Bitbox"
     }
   ],
-  "saved_at": "2026-12-29T04:15:07.342019"
+  "saved_at": "2026-12-29T19:48:25.143639"
 }
