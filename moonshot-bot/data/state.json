@@ -9,10 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-23T03:41:40.702175",
-      "message": "Jupiter quote failed for SYRUP"
-    },
-    {
       "time": "2026-12-23T18:52:41.787038",
       "message": "Jupiter quote failed for GPRO"
     },
@@ -87,7 +83,11 @@
     {
       "time": "2026-12-30T00:59:06.422717",
       "message": "Jupiter quote failed for VAULTIP"
+    },
+    {
+      "time": "2026-12-31T00:31:26.569543",
+      "message": "Jupiter quote failed for EURC"
     }
   ],
-  "saved_at": "2026-12-30T19:17:50.637255"
+  "saved_at": "2026-12-31T00:31:40.362811"
 }

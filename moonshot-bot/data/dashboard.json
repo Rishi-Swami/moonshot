@@ -11,11 +11,11 @@
   "openPositions": 0,
   "activeCoins": "scanning...",
   "whalesTracked": 3,
-  "lastSignal": "2026-12-30T00:59:06.422717",
+  "lastSignal": "2026-12-31T00:31:26.569543",
   "trades": [],
   "botStatus": "running",
   "error": null,
   "errorHistory": [],
-  "lastUpdated": "2026-12-30T19:17:50.637719",
+  "lastUpdated": "2026-12-31T00:31:40.364154",
   "paperTrading": true
 }
