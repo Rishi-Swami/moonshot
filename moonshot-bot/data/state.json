@@ -9,26 +9,6 @@
   },
   "errors": [
     {
-      "time": "2026-12-23T18:52:41.787038",
-      "message": "Jupiter quote failed for GPRO"
-    },
-    {
-      "time": "2026-12-23T18:52:51.608453",
-      "message": "Jupiter quote failed for GPRO"
-    },
-    {
-      "time": "2026-12-23T23:39:17.382509",
-      "message": "Jupiter quote failed for GPRO"
-    },
-    {
-      "time": "2026-12-24T03:43:18.467614",
-      "message": "Jupiter quote failed for GPRO"
-    },
-    {
-      "time": "2026-12-24T18:33:43.860044",
-      "message": "Jupiter quote failed for WBTC"
-    },
-    {
       "time": "2026-12-24T23:14:33.813011",
       "message": "Jupiter quote failed for WBTC"
     },
@@ -87,7 +67,27 @@
     {
       "time": "2026-12-31T00:31:26.569543",
       "message": "Jupiter quote failed for EURC"
+    },
+    {
+      "time": "2027-01-01T19:40:17.444051",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2027-01-01T19:40:17.456904",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2027-01-01T19:40:17.469738",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2027-01-01T19:40:18.455597",
+      "message": "Jupiter quote failed for FRONTIER"
+    },
+    {
+      "time": "2027-01-01T19:40:18.469662",
+      "message": "Jupiter quote failed for FRONTIER"
     }
   ],
-  "saved_at": "2027-01-01T00:57:30.717047"
+  "saved_at": "2027-01-01T19:40:32.154044"
 }
